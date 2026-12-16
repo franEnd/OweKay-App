@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "OweKay",
+    "icon": "./assets/brand/owekay-icon.png",
+    "slug": "utangbuddy-ai",
+    "scheme": "utangbuddy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.utangbuddy.app",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.utangbuddy.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-notifications",
+      "expo-font",
+      "@react-native-community/datetimepicker",
+      "expo-asset"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/brand/owekay-icon.png"
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "090c73c7-523c-46e1-a37d-5665717dded7"
+      }
+    },
+    "owner": "frnx01"
+  }
+}
